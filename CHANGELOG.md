@@ -13,6 +13,12 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v1.2.1] - December 31, 2026
+
+- **Changed:** App version now matches the release.
+- **Fixed:** README link to the `1.1.2` branch pointed to a branch that does not exist.
+- **Fixed:** README link to the web build pointed to another repository.
+
 ## [v1.2.0] - January 6, 2026
 
 - **Changed:** Clean re-upload to new GitHub account for migration purposes.
@@ -26,4 +32,5 @@ Changes are organized into the following categories:
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/flutter-portfolio-site/branches
+[v1.2.1]: https://github.com/dileepadev/flutter-portfolio-site/releases/tag/v1.2.1
 [v1.2.0]: https://github.com/dileepadev/flutter-portfolio-site/releases/tag/v1.2.0

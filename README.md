@@ -42,6 +42,7 @@ Deployed Website: <https://dileepadev.github.io/flutter-portfolio-site>
 > | Pre-Feature release 1 | v1.1.0 | February 16, 2023 |
 > | Feature release 1 | v1.1.1 | February 16, 2023 |
 > | Feature release 2 | v1.2.0 | January 6, 2026 |
+> | Patch release 1 | v1.2.1 | December 31, 2026 |
 >
 ### 🎉 View all releases
 
@@ -55,7 +56,7 @@ Source Code
   of the source code
 * [1.0.0](https://github.com/dileepadev/flutter-portfolio-site/tree/1.0.0) - Stable 1.0.0 version of
   the source code
-* [1.1.1](https://github.com/dileepadev/flutter-portfolio-site/tree/1.1.1) - Stable 1.1.1 version of
+* [1.1.2](https://github.com/dileepadev/flutter-portfolio-site/tree/1.1.2) - Stable 1.1.2 version of
   the source code
 * [1.2.0](https://github.com/dileepadev/flutter-portfolio-site/tree/1.2.0) - Stable 1.2.0 version of
   the source code
@@ -99,7 +100,7 @@ Web Build
 
 ## 🚀 How to Run
 
-* Download `web-build` directory from the [web-build](https://github.com/dileepadev/dileepadev/tree/web-build) branch.
+* Download `web-build` directory from the [web-build](https://github.com/dileepadev/flutter-portfolio-site/tree/web-build) branch.
 * Move the build files to a server such as `localhost`, `GitHub Pages`, or any other `http/https` web server.
 * Set up and run the `index.html` file.
 * Build the project using `flutter build web` command and deploy it to any web server.

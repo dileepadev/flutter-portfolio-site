@@ -6,7 +6,7 @@ class DataValues {
       'Hello there, I\'m Dileepa Bandara. This is my personal website, which contains public information that anyone can find on the internet.';
   static const String appDeveloper = 'Dileepa Bandara';
   static const String appPackage = 'dev.dileepa.flutter_portfolio_site';
-  static const String appVersion = '1.2.0';
+  static const String appVersion = '1.2.1';
   static const String appBuildNumber = '1';
 
   // External links
